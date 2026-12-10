@@ -1,0 +1,18 @@
+model_reasoning_effort = "medium"
+model = "gpt-6.2-sol"
+
+[agents]
+default_subagent_reasoning_effort = "low"
+default_subagent_model = "gpt-6.2-sol"
+
+[agents.fast_scout]
+description = "Read-only repository scouting and log discovery."
+config_file = "agents/fast-scout.toml"
+
+[agents.feature_builder]
+description = "Scoped daily code, UI and test implementation."
+config_file = "agents/feature-builder.toml"
+
+[agents.blind_reviewer]
+description = "Independent final review; architecture and cross-service diagnosis."
+config_file = "agents/blind-reviewer.toml"

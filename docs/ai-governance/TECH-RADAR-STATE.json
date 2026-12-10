@@ -1,0 +1,30 @@
+{
+  "project_name": "faceall-666/mac-mini-archive-info",
+  "detected_stack": {
+    "languages": [
+      "HTML"
+    ],
+    "frameworks_and_tools": [
+      "Static HTML/CSS/JavaScript"
+    ],
+    "product_type": "Public description and privacy policy for the personal Mac-mini-Archive integration. No archive files or credentials.",
+    "manifests": [],
+    "evidence_ref": "b247aafa5d805d02a0258a4e20ebea9acedf4d2c"
+  },
+  "quality_gates": [],
+  "last_checked_utc": "2026-12-10T12:29:08Z",
+  "next_due_utc": "2026-12-17T12:29:08Z",
+  "active_cli_versions": {
+    "claude": "2.1.306",
+    "codex": "0.147.0"
+  },
+  "radar_status": "completed",
+  "initial_run": "explicit_owner_request",
+  "model_availability": "Configured Owner-requested model IDs; account availability not invoked or verified.",
+  "validation_scope": "Governance syntax, preservation, timestamp, skill link, model routing; product gates discovered, not run for this documentation-only change.",
+  "source_inspection": {
+    "commit": "b247aafa5d805d02a0258a4e20ebea9acedf4d2c",
+    "tree_complete": true
+  },
+  "governance_validation_command": "python3 docs/ai-governance/validate.py"
+}
