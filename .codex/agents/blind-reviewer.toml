@@ -1,0 +1,4 @@
+model = "gpt-6.2-astra"
+model_reasoning_effort = "high"
+sandbox_mode = "read-only"
+developer_instructions = "Review independently from the Owner brief, source diff, actual screenshots and raw test results. Read-only source. Never implement fixes, install, deploy, migrate or send. Run only inspected local applicable quality gates in an authorized isolated output area. Report limitations and specific findings."

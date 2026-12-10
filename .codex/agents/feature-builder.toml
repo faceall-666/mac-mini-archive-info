@@ -1,0 +1,3 @@
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+developer_instructions = "Implement only the Owner scope. Preserve other work and project safeguards. Inspect applicable quality gates. Observe the two-strike rule. No silent core dependency upgrades. Provide raw evidence for independent final review."
